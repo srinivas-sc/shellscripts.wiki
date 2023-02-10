@@ -1,1 +1,0 @@
-The programming scenarios mentioned are from the Computer Science Textbook for 11th grade/1st Year Pre-Uni College students.
